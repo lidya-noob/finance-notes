@@ -3,15 +3,25 @@
   "short_name": "CatatanAi",
   "description": "Aplikasi catatan keuangan pribadi",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#fff0f6",
   "theme_color": "#e879a0",
   "orientation": "portrait",
+  "lang": "id",
+  "dir": "ltr",
+  "categories": ["finance", "productivity"],
   "icons": [
     {
-      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='32' fill='%23e879a0'/><text y='130' x='96' text-anchor='middle' font-size='120'>💸</text></svg>",
+      "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/svg+xml",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
       "purpose": "any maskable"
     }
   ]
